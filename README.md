@@ -6,8 +6,8 @@ how many items remain, and how many more are needed to fill another one.
 ## How to run
 
 ```bash
-gcc packing_calculator.c -o packing_calculator
-./packing_calculator
+gcc Packing_Calculator.c -o Packing_Calculator
+./Packing_Calculator
 ```
 
 ## Example
